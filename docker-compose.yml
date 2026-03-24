@@ -1,0 +1,5 @@
+services:
+  order-orchestration:
+    build: .
+    ports:
+      - "8081:8080"
